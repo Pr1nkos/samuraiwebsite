@@ -16,3 +16,7 @@ npx serve .
 - `assets/css`, `assets/js` — стили и скрипты
 - `assets/img`, `assets/vd` — изображения и видео
 - `assets/vendor` — сторонние библиотеки (Bootstrap, Bootstrap Icons, Boxicons, AOS, GLightbox)
+
+## Политика загрузки ресурсов
+
+Скрипты подключаются из локального каталога assets. Для Google Fonts разрешены таблица стилей и шрифты. При добавлении виджета проверьте CSP в index.html и консоль браузера. Тест разметки — `python -m unittest discover -s tests`.
